@@ -1,0 +1,6 @@
+{
+  "name": "Vessel",
+  "description": "Lightweight desktop media utility to grab web video/audio, shrink video files, and convert images.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
